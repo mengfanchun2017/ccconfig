@@ -9,6 +9,14 @@
       "max_context_tokens": 400,
       "builtin": true
     },
+    "minimax4": {
+      "name": "minimax4",
+      "base_url": "https://api.minimaxi.com/anthropic",
+      "model": "MiniMax-M4",
+      "small_model": "MiniMax-M3.1-Flash",
+      "max_context_tokens": 1000,
+      "builtin": true
+    },
     "deepseek41flash": {
       "name": "deepseek4.1flash",
       "base_url": "https://api.deepseek.com/anthropic",
